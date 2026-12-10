@@ -1,0 +1,99 @@
+
+body {
+    background: linear-gradient(#001b50, #003b85, #f5c400);
+    background-attachment: fixed;
+    font-family: Verdana, sans-serif;
+    margin: 20px;
+    color: white;
+}
+
+header {
+    background-color: #00143d;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    border-bottom: 5px solid #f5c400;
+}
+
+.titulo-principal {
+    font-size: 40px;
+    color: #f5c400;
+}
+
+nav {
+    background-color: #003b85;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+nav a:hover {
+    color: #f5c400;
+    text-decoration: underline;
+}
+.texto-informativo {
+    background-color: rgba(255,255,255,0.95);
+    color: #001b50;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    border-left: 6px solid #f5c400;
+}
+
+.seccion-titulo {
+    text-decoration: underline;
+    color: #003b85;
+    font-size: 24px;
+}
+
+.tarjeta {
+    background-color: #e8eef8;
+    color: #001b50;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #f5c400;
+}
+
+.tarjeta h3 {
+    color: #003b85;
+}
+
+.imagen-pagina {
+    border-radius: 15px;
+    border: 4px solid #f5c400;
+ max-width: 100%;
+    height: auto;
+}
+.navbar {
+    background-color: #001b50 !important;
+    border-bottom: 4px solid #f5c400;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.navbar-brand {
+    color: #f5c400 !important;
+    font-weight: bold;
+    font-size: 20px;
+}
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f5c400 !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: #f5c400 !important;
+}
+
+.navbar-toggler {
+    border: 1px solid #f5c400;
+}
